@@ -1,0 +1,9 @@
+# Framework de Agentes Inteligentes
+# No requiere dependencias externas - solo usa la biblioteca estándar de Python
+
+# Python 3.7 o superior es requerido
+# No se necesitan paquetes adicionales para la funcionalidad básica
+
+# Opcional para desarrollo:
+# pytest>=7.0.0  # Para ejecutar tests (si se agregan en el futuro)
+# mypy>=0.990    # Para type checking
